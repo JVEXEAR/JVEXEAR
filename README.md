@@ -23,10 +23,6 @@ I build **Arduino projects** and **Windows algorithms**.
 
 ## 🧠 What I do
 
--   🔐 AI analysis
--   🤖 Automation & integrations
--   📊 Dashboards & analytics
-
 ---
 
 ## 🛠️ Tech Stack
