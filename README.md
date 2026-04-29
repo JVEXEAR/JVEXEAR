@@ -22,14 +22,10 @@ I build **Arduino projects** and **Windows algorithms**.
 ---
 
 ## 🧠 What I do
-
+* Machine Learning Operations(MLOps)
 ---
 
 ## 🛠️ Tech Stack
-
-### Frontend
-
-![JavaScript](https://img.shields.io/badge/JavaScript-FFD43B?style=for-the-badge&logo=javascript&logoColor=000)
 
 
 ### Backend
